@@ -6,6 +6,9 @@
 <title>The Museum of Us</title>
 <link rel="preload" as="image" href="gallery-1-date-free-connected-floor.jpg">
 <link rel="preload" as="image" href="gallery-2-room.PNG">
+<link rel="preload" as="image" href="gallery-2-scene-1-restaurant.PNG">
+<link rel="preload" as="image" href="gallery-2-scene-2-east-coast.PNG">
+<link rel="preload" as="image" href="gallery-2-scene-4-first-kiss.PNG">
 <link rel="preload" as="image" href="gallery-3.PNG">
 <link rel="preload" as="image" href="gallery-4.PNG">
 <link rel="preload" as="image" href="watch-okc-logo-overlay.png">
@@ -6321,6 +6324,17 @@ button {
   outline-offset:4px;
 }
 
+/* Keep Gallery II's long scenes usable on short mobile screens. */
+@media (max-width: 600px) {
+  #gallery2Exhibit1 .g2-content {
+    max-height: calc(100dvh - 108px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+  }
+  #gallery2Exhibit1 .g2-button { min-height: 44px; }
+}
+
 </style>
 </head>
 
@@ -7607,6 +7621,10 @@ function g2RenderScene(scene, immediate = false) {
             <br><br>
             Please refrain from bringing up this result
             at every available opportunity.
+            <br><br>
+            <button class="g2-button" type="button" onclick="returnToGallery2Room()">
+              RETURN TO GALLERY II →
+            </button>
           </div>
 
         </div>
