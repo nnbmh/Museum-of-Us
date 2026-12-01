@@ -6335,6 +6335,10 @@ button {
   #gallery2Exhibit1 .g2-button { min-height: 44px; }
 }
 
+/* The ending carries its own return action. */
+#gallery2Exhibit2.g2-car-ending .g2-back { display:none !important; }
+#gallery2Exhibit2 .g2-car-end-return { margin-top:24px; min-height:44px; }
+
 </style>
 </head>
 
@@ -7821,6 +7825,7 @@ function g2CarRender(scene, immediate = false) {
     );
 
     content.classList.remove("g2-car-freeze");
+    exhibit.classList.toggle("g2-car-ending", scene >= 5);
 
     if (scene === 0) {
 
@@ -7930,31 +7935,34 @@ function g2CarRender(scene, immediate = false) {
 
     else if (scene === 5) {
 
-      label.textContent = "ARCHIVAL NOTICE";
-      title.textContent = "RECORDS INCOMPLETE.";
+      label.textContent = "AFTER THAT ANSWER";
+      title.textContent = "None of the Above";
 
       text.textContent =
-        "The exact conversation that followed has unfortunately been lost to history.";
+        "There wasn't one perfect follow-up line. We kept talking, and somewhere in that conversation, I asked you to be my boyfriend.";
 
       interaction.innerHTML = `
         <button class="g2-car-button" onclick="g2CarRender(6)">
-          VIEW CONFIRMED OUTCOME →
+          AND YOU SAID? →
         </button>
       `;
     }
 
     else if (scene === 6) {
 
-      label.textContent = "THE MOMENT WE BECAME US";
-      title.textContent = "And Just Like That...";
+      label.textContent = "19 NOVEMBER 2024";
+      title.textContent = "You Said Yes";
 
       text.textContent =
-        "Whatever happened in those last ten minutes, they arrived at an answer.";
+        "I asked you to be my boyfriend, and you said yes. I still think about that drive home.";
 
       interaction.innerHTML = `
         <div class="g2-car-stamp">
           RELATIONSHIP STATUS: OFFICIAL
         </div>
+        <button class="g2-car-button g2-car-end-return" type="button" onclick="returnToGallery2Room()">
+          RETURN TO GALLERY II →
+        </button>
       `;
     }
 
