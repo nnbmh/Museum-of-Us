@@ -7897,49 +7897,41 @@ function g2CarRender(scene, immediate = false) {
 
       content.classList.add("g2-car-freeze");
 
-      label.textContent = "AN UNEXPECTED RESPONSE";
-      title.textContent = "EXCUSE ME?";
+      label.textContent = "MY REACTION";
+      title.textContent = "Wdym?";
 
       text.textContent =
-        "She would like to know what she was supposed to do with that answer.";
+        "I wasn't sure what you meant, so I asked you to explain.";
 
       interaction.innerHTML = `
         <button class="g2-car-button" onclick="g2CarRender(4)">
-          WHAT HAPPENED NEXT? →
+          WHAT DID YOU MEAN? →
         </button>
       `;
     }
 
     else if (scene === 4) {
 
-      label.textContent = "THE ARCHIVE NEEDS YOUR HELP";
-      title.textContent = "What Happened Next?";
+      label.textContent = "WHAT YOU MEANT";
+      title.textContent = "You Left It Up to Me";
 
       text.textContent =
-        "The museum has three possible explanations. Which one sounds right?";
+        "You explained that you didn't mind if I wanted us to be together, but you were okay with how things were too. Ultimately, it was up to me.";
 
       interaction.innerHTML = `
         <button class="g2-car-button" onclick="g2CarRender(5)">
-          SHE ASKED HIM TO EXPLAIN
-        </button>
-
-        <button class="g2-car-button" onclick="g2CarRender(5)">
-          HE FINALLY GAVE A STRAIGHT ANSWER
-        </button>
-
-        <button class="g2-car-button" onclick="g2CarRender(5)">
-          THEY SOMEHOW FIGURED IT OUT
+          SO WHAT DID I CHOOSE? →
         </button>
       `;
     }
 
     else if (scene === 5) {
 
-      label.textContent = "AFTER THAT ANSWER";
-      title.textContent = "None of the Above";
+      label.textContent = "MY ANSWER";
+      title.textContent = "I Knew What I Wanted";
 
       text.textContent =
-        "There wasn't one perfect follow-up line. We kept talking, and somewhere in that conversation, I asked you to be my boyfriend.";
+        "We kept talking, and I asked you to be my boyfriend.";
 
       interaction.innerHTML = `
         <button class="g2-car-button" onclick="g2CarRender(6)">
@@ -7954,7 +7946,7 @@ function g2CarRender(scene, immediate = false) {
       title.textContent = "You Said Yes";
 
       text.textContent =
-        "I asked you to be my boyfriend, and you said yes. I still think about that drive home.";
+        "That drive home became the day we made it official.";
 
       interaction.innerHTML = `
         <div class="g2-car-stamp">
