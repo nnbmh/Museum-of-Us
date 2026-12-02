@@ -5711,15 +5711,9 @@ button {
 #gallery3Room .g3-floor-point.seen { background:radial-gradient(circle,#fffdfa,#f2d7a0 60%,#b88e55);box-shadow:0 0 16px #e9ca8a; }
 #gallery3Room .g3-floor-point:focus-visible { outline:2px solid #fff;outline-offset:3px; }
 #gallery3Room .g3-final-plaque {
-  position:absolute;left:42.85%;top:69.1%;width:14.3%;height:3.8%;
-  z-index:10;display:flex;align-items:center;justify-content:center;
-  border:2px solid #a87d48;border-radius:7px;
-  background:linear-gradient(#fff0ce,#e6ca93);
-  box-shadow:0 3px 9px rgba(28,19,10,.35),inset 0 0 0 2px #fff4d8;
-  color:#332919;text-align:center;
-  font:italic 600 clamp(11px,1.45vw,20px)/1 "Cormorant Garamond",Georgia,serif;
-  opacity:0;transform:translateY(5px);transition:opacity .7s ease,transform .7s ease;
-  pointer-events:none;
+  position:absolute;inset:0;width:100%;height:100%;object-fit:fill;
+  z-index:3;clip-path:inset(68.8% 43% 26.3% 43%);
+  opacity:0;transition:opacity .7s ease;pointer-events:none;
 }
 #gallery3Room .g3-final-line {
   position:absolute;left:20%;bottom:21%;width:60%;z-index:10;margin:0;
@@ -6854,6 +6848,7 @@ button {
   class="g3-room-art"
   src="gallery-3.PNG"
   alt="Gallery III — Through My Eyes">
+<img class="g3-final-plaque" src="gallery-3-plaque-love.webp" alt="" aria-hidden="true">
 <div class="g3-photo-reveal" aria-hidden="true">
   <img src="faris-gallery-iii.jpeg" alt="">
 </div>
@@ -6943,7 +6938,6 @@ button {
     <button class="g3-floor-point" style="--point:4;--rise:0px" onclick="revealGallery3(4)" aria-label="Reveal the fifth part of the portrait">V</button>
   </div>
   <div class="g3-floor-hint">✧ TAP THE FIVE POINTS ON THE FLOOR ✧</div>
-  <div class="g3-final-plaque" aria-hidden="true">The Faris I Love</div>
   <p class="g3-final-line" aria-live="polite">I know I don’t always say these things when I notice them… but this is how I see you, sayang.</p>
   <div id="g3PortraitPanel" class="g3-portrait-panel" hidden role="dialog" aria-modal="true" aria-labelledby="g3PortraitTitle">
     <small id="g3PortraitLabel">THE FARIS I KNOW</small>
