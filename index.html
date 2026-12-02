@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>The Museum of Us</title>
 <link rel="preload" as="image" href="gallery-1-plaques-centered.png">
-<link rel="preload" as="image" href="gallery-2-room-plaques-centered.png">
+<link rel="preload" as="image" href="gallery-2-room-no-dates.webp">
 <link rel="preload" as="image" href="gallery-2-scene-1-restaurant.PNG">
 <link rel="preload" as="image" href="gallery-2-scene-2-east-coast.PNG">
 <link rel="preload" as="image" href="gallery-2-scene-4-first-kiss.PNG">
@@ -3009,7 +3009,7 @@ button {
   position: absolute;
   inset: 0;
 
-  background-image: url("gallery-2-room-plaques-centered.png");
+  background-image: url("gallery-2-room-no-dates.webp");
   background-size: 100% 100%;
   background-position: center;
   background-repeat: no-repeat;
@@ -6336,6 +6336,7 @@ button {
 }
 
 /* The ending carries its own return action. */
+#gallery2Exhibit1:has(#g2Warning.visible) .g2-back { display:none !important; }
 #gallery2Exhibit2.g2-car-ending .g2-back { display:none !important; }
 #gallery2Exhibit2 .g2-car-end-return { margin-top:24px; min-height:44px; }
 
